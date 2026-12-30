@@ -4,19 +4,21 @@ This repository contains Java programs organized into two folders so homework an
 
 ## Folder Structure
 
-- `Task/` - 14 homework programs
+- `Task/` - 16 homework programs
 - `Classwork/` - 118 classwork programs (includes `studentpackage/Student.java`)
 - Root files - `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, `.gitignore`, `filelist.txt`
 
-## Homework - `Task/` (14 files)
+## Homework - `Task/` (16 files)
 
 - `DigitalLibrarySecretCode.java` - The Digital Library's Secret Identification Code (unique chars + removed count)
 - `DigitalStorageCompression.java` - The Digital Storage Compression (run-length encoding)
 - `EmergencyRescueMission.java` - The Emergency Rescue Mission (projectile motion)
 - `EmergencyResourceDistribution.java` - The Emergency Resource Distribution Challenge (longest zero-sum subarray)
 - `EmergencyWaterStorage.java` - The Emergency Water Storage Facility: maximum enclosed area using two pointers
+- `FindMinimumInRotatedSortedArray.java` - LeetCode 153 Find Minimum in Rotated Sorted Array: binary search for the minimum in a rotated sorted array O(log n)
 - `HistoricalTemperatureInvestigation.java` - The Historical Temperature Investigation: next warmer day using monotonic stack
 - `InternationalArtExhibition.java` - The International Art Exhibition: matrix rotation 90° clockwise in-place
+- `KokoEatingBananas.java` - LeetCode 875 Koko Eating Bananas: binary search on the answer for the minimum eating speed
 - `MountainSignalNetwork.java` - The Mountain Signal Transmission Network (leaders from right)
 - `NewspaperPublishingError.java` - The Newspaper Publishing Error (reverse word order)
 - `RailwayCargoLoading.java` - The Railway Cargo Loading Challenge: minimum train capacity using binary search
